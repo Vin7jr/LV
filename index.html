@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nossa História 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f3f2;
+    color: #222;
+    overflow-x: hidden;
+}
+
+/* VINHETA */
+
+.intro {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #f4f3f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 9999;
+    transition: opacity 1.5s ease;
+}
+
+.intro.fade-out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.intro-date {
+    font-size: 13px;
+    color: #777;
+    letter-spacing: 3px;
+    min-height: 20px;
+}
+
+.intro-date span {
+    border-right: 1px solid #777;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+.intro-heart {
+    opacity: 0;
+    margin-left: 6px;
+    font-size: 12px;
+    animation: fadeHeart 1.5s ease forwards;
+    animation-delay: 3.5s;
+}
+
+@keyframes fadeHeart {
+    to { opacity: 1; }
+}
+
+/* CONTAINER */
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    margin-top: 60px;
+    font-weight: normal;
+}
+
+.date {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+    margin-top: -10px;
+    letter-spacing: 3px;
+}
+
+/* FOTO */
+
+.section {
+    margin-bottom: 80px;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.photo-frame {
+    padding: 8px;
+    border: 1px solid #000;
+    border-radius: 20px;
+    margin-top: 30px;
+    background: #fff;
+}
+
+.photo-frame img,
+.photo-frame video {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: center;
+    margin-top: 25px;
+    white-space: pre-line;
+}
+
+/* FINAL */
+
+.final {
+    text-align: center;
+    margin-top: 120px;
+    margin-bottom: 120px;
+}
+
+.pergunta {
+    margin-top: 40px;
+    font-size: 22px;
+    min-height: 30px;
+}
+
+.pulse-heart {
+    display: inline-block;
+    margin-left: 8px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+    100% { transform: scale(1); }
+}
+
+/* CORAÇÕES */
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 18px;
+    color: transparent;
+    -webkit-text-stroke: 1px black;
+    animation: subir 8s linear infinite;
+    opacity: 0.6;
+}
+
+@keyframes subir {
+    0% { transform: translateY(0) scale(0.8); }
+    100% { transform: translateY(-110vh) scale(1.3); opacity: 0; }
+}
+
+button:hover {
+    background: #000;
+    color: #fff;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- VINHETA -->
+<div class="intro" id="intro">
+    <h1>Nossa História 🤍</h1>
+    <div class="intro-date">
+        <span id="introTyping"></span>
+        <span class="intro-heart">🤍</span>
+    </div>
+</div>
+
+<div class="container">
+
+<h1>Nossa História 🤍</h1>
+<div class="date">04 • 04 • 2026</div>
+
+
+<!-- TEXTO 2023 -->
+<div class="section">
+    <p style="font-size:22px; font-weight:bold; text-align:center;">
+2023...
+    </p>
+
+    <p>
+Nossa história começa há exatos 3 anos atrás, onde a gente ainda nem era do mesmo ciclo de amizade, mas desde ali a gente já se falava sem pensar em nada, apenas criando um vínculo de amizade.
+
+Acabou que a gente foi se aproximando cada vez mais, você veio pro meu vínculo de amizade e ficamos mais próximos ainda.
+
+Com isso, foi criando em mim um sentimento diferente por você, e desde ali eu sabia que você ia ser minha, só não imaginava o quão difícil seria.
+
+Muitas tentativas de conseguir pelo menos um beijo seu e nada.
+
+Claramente eu não desisti, eu estava dedicado que você ia ser minha, não tinha pra onde você fugir e olha que tentou bastante.
+
+Mas até então, só amizade.
+    </p>
+</div>
+
+<!-- TEXTO 2024 -->
+<div class="section">
+    <p style="font-size:22px; font-weight:bold; text-align:center;">
+2024...
+    </p>
+
+    <p>
+Após mais de um ano de amizade, eu esperava que você lembrasse do meu aniversário, né?
+
+Mais de um ano convivendo todo dia juntos e não dar nem um simples “feliz aniversário”.
+
+Eu pensei: não é possível que não vai falar nada.
+
+Dia 04 de agosto e nada de mensagem sua.
+
+A partir desse dia eu decidi que realmente não ia ter jeito.
+
+Não teve nem feliz aniversário, quem dirá um beijo.
+
+Pensei que estava enganado de que você seria minha.
+
+Mas foi a partir disso que começou a NOSSA HISTÓRIA.
+    </p>
+</div>
+
+<!-- FOTO 2024 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto2024.jpg" alt="">
+    </div>
+</div>
+
+<!-- CONTINUAÇÃO 2024 -->
+<div class="section">
+    <p>
+Um momento até então muito bom, fomos criando um vínculo maior, um sentimento maior, criamos muitas memórias também.
+
+Até que a gente começou a se desentender, ficamos muito tempo afastados e tudo começou a se desmoronar, e ali eu já sabia e sentia o que aconteceria, e já era tarde para tentar consertar as coisas.
+    </p>
+</div>
+
+<div class="section">
+    <p style="text-align:center; font-weight:bold; font-size:22px;">
+2025…
+    </p>
+
+    <p>
+Com certeza o começo do ano não foi dos melhores, na verdade começou da pior forma possível, sem você, cada um no seu canto, te olhar e não poder te ter por perto mesmo sabendo que você também queria estar perto.
+
+Eu achava que nossa história juntos tinha acabado ali infelizmente e aprendi a conviver sem você, mas a verdade é que nunca soube e nunca tirei você do pensamento.
+    </p>
+
+    <p style="font-weight:bold; text-align:center;">
+Até que…
+    </p>
+
+    <p>
+Uma simples mensagem minha de “Onde você vai assistir o jogo?” sem intenção alguma de nada nos reconectou novamente, e a partir daí recomeça a NOSSA HISTÓRIA, mas dessa vez melhor do que nunca e com mais certeza ainda que você é o amor da minha vida….
+    </p>
+</div>
+
+
+<!-- FOTO 1 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto1.jpg" alt="">
+    </div>
+    <p>
+Nesse dia,
+o jeito que você segurou minha mão já dizia tudo.
+
+Não era uma foto qualquer.
+Não era um gesto qualquer.
+
+Era como se, sem perceber,
+a gente estivesse começando tudo outra vez.
+    </p>
+</div>
+
+<!-- FOTO 2 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto2.jpg" alt="">
+    </div>
+    <p>
+O dia em que realmente tudo começou a mudar,
+você foi comigo assistir ao meu filme preferido, mesmo não gostando.
+
+Eu fiquei muito feliz de você ter aceitado ir comigo.
+    </p>
+</div>
+
+<!-- FOTO 3 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto3.jpg" alt="">
+    </div>
+    <p>
+O dia que meu moletom mudou de dono.
+Depois desse dia você tomou conta dele e não largou mais.
+    </p>
+</div>
+
+<!-- FOTO 4 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto4.jpg" alt="">
+    </div>
+    <p>
+A primeira foto que postamos juntos,
+inclusive uma das mais fofas que temos juntos.
+    </p>
+</div>
+
+<!-- FOTO 5 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto5.jpg" alt="">
+    </div>
+    <p>
+Nosso último dia de aula juntos.
+
+Quem diria que a escola fosse me proporcionar algo tão incrível,
+que foi ter encontrado o amor da minha vida.
+
+Sem dúvida, minha melhor lembrança do tempo de escola
+foi ter te conhecido e passado todo esse tempo com você.
+    </p>
+</div>
+
+<!-- FOTO 6 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto6.jpg" alt="">
+    </div>
+    <p>
+Aqui eu não preciso nem pensar muito pra dizer
+que foi um dos dias mais felizes da minha vida.
+
+Ter ganhado um presente de Natal da mulher da minha vida,
+cada coisa pensada exatamente pra mim.
+
+Não podia ser mais perfeito.
+
+E o melhor: ter passado o dia com você e sua família.
+
+Simplesmente incrível.
+    </p>
+</div>
+
+<!-- FOTO 7 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto7.jpg" alt="">
+    </div>
+    <p>
+Nossa primeira viagem juntos.
+
+Há um ano atrás, quem diria que a gente estaria junto novamente
+e muito menos viajando juntos.
+
+Por essa nem a gente esperava,
+mas Deus tinha um futuro maravilhoso esperando a gente.
+
+Nós só não sabíamos ainda.
+
+Tudo no tempo Dele.
+    </p>
+</div>
+
+<!-- FOTO 8 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto8.jpg" alt="">
+    </div>
+    <p>
+Meu primeiro filme de terror.
+
+Confesso que fiquei morrendo de medo,
+mas não vou negar que eu gostei.
+
+Não pelo filme,
+porque definitivamente eu fiquei com bastante medo,
+
+mas sim pelo nosso momento.
+
+Abraçados, assistindo.
+
+Eu poderia viver nesse abraço
+que eu seria a pessoa mais feliz da vida.
+    </p>
+</div>
+
+<!-- FOTO 9 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto9.jpg" alt="">
+    </div>
+    <p>
+O privilégio de ver o nascer do sol juntos.
+
+Um momento incrível e único,
+e ter vivido este momento ao seu lado
+torna mais especial ainda.
+    </p>
+</div>
+
+<!-- FOTO 10 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto10.jpg" alt="">
+    </div>
+    <p>
+O fim da nossa viagem.
+
+Muitos momentos inesquecíveis,
+muitas fotos,
+muita risada.
+
+Ter passado todos esses dias com você
+me fez pensar e ter a certeza
+de quanto eu sou feliz ao seu lado
+
+e quero viver com você para sempre!
+    </p>
+</div>
+
+<!-- VIDEO -->
+<div class="section">
+    <div class="photo-frame">
+        <video src="video1.mp4" controls></video>
+    </div>
+    <p>
+Bom… a música diz tudo.
+
+“Tão bom te amar…”
+
+    </p>
+</div>
+
+<!-- FOTO 11 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto11.jpg" alt="">
+    </div>
+    <p>
+Esse dia foi muito bom.
+
+Muitas emoções.
+
+Até hoje eu me pergunto como alguém esquece o nome da mãe.
+
+É muito bom conviver com você.
+
+Sempre me faz dar boas risadas.
+
+Uma das melhores coisas no nosso relacionamento,
+com certeza.
+
+    </p>
+</div>
+
+<!-- FOTO 12 -->
+<div class="section">
+    <div class="photo-frame">
+        <img src="foto12.jpg" alt="">
+    </div>
+    <p>
+E por fim, nossa foto mais recente.
+
+Apesar de tudo, foi sim um dia muito bom.
+
+Pena que não deu tempo de terminar o que a gente começou, kkk.
+
+Mas ver a sua felicidade em assistir a um simples filme
+fez minha felicidade.
+
+Ver você sorrindo e feliz é o que me faz feliz.
+
+Eu sempre me apaixono cada vez mais nesse sorriso.
+
+Às vezes sonso,
+mas esse é o que eu mais gosto,
+
+porque eu sei o que vem logo após esse sorriso.
+    </p>
+</div>
+
+<!-- TEXTO FINAL EMOCIONANTE -->
+<div class="section">
+    <p style="margin-top:100px;">
+Depois de todo esse tempo,
+eu tenho toda certeza de que você é a mulher da minha vida.
+
+Eu quero passar o resto da minha vida com você.
+
+Eu prometo que vou estar sempre com você para o que você precisar.
+
+Para te fazer feliz.
+Para cuidar de você.
+Para ser fiel a você.
+
+Eu escolho você todos os dias.
+    </p>
+</div>
+
+<!-- BOTÃO -->
+<div class="final section">
+    <button id="btnPergunta" style="
+        background:none;
+        border:1px solid #000;
+        padding:12px 25px;
+        border-radius:30px;
+        font-size:16px;
+        cursor:pointer;
+        transition:0.4s;
+    ">
+        Ler mais... 🤍
+    </button>
+
+    <h2 class="pergunta" id="perguntaFinal"></h2>
+</div>
+
+</div>
+
+<script>
+
+// VINHETA DIGITANDO
+const textoIntro = "04 • 04 • 2026";
+let i = 0;
+
+function digitarIntro() {
+    if (i < textoIntro.length) {
+        document.getElementById("introTyping").innerHTML += textoIntro.charAt(i);
+        i++;
+        setTimeout(digitarIntro, 120);
+    }
+}
+
+digitarIntro();
+
+setTimeout(() => {
+    document.getElementById("intro").classList.add("fade-out");
+}, 6000);
+
+// SCROLL ANIMATION
+const sections = document.querySelectorAll('.section');
+
+window.addEventListener('scroll', () => {
+    sections.forEach(sec => {
+        const position = sec.getBoundingClientRect().top;
+        const screen = window.innerHeight * 0.85;
+        if(position < screen){
+            sec.classList.add('show');
+        }
+    });
+});
+
+// CORAÇÕES
+function criarCoracao() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 8000);
+}
+setInterval(criarCoracao, 900);
+
+// VIDEO AUTO PLAY VISÍVEL
+const video = document.getElementById("videoEspecial");
+
+if(video){
+    const observerVideo = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                video.play();
+            } else {
+                video.pause();
+            }
+        });
+    }, { threshold: 0.6 });
+
+    observerVideo.observe(video);
+}
+
+// BOTÃO E TEXTO DIGITANDO
+const btn = document.getElementById("btnPergunta");
+const pergunta = document.getElementById("perguntaFinal");
+
+const textoPergunta = "Agora eu tenho uma pergunta a fazer...";
+let indexPergunta = 0;
+
+btn.addEventListener("click", () => {
+    btn.style.display = "none";
+    digitarPergunta();
+});
+
+function digitarPergunta() {
+    if (indexPergunta < textoPergunta.length) {
+        pergunta.innerHTML += textoPergunta.charAt(indexPergunta);
+        indexPergunta++;
+        setTimeout(digitarPergunta, 90);
+    } else {
+        pergunta.innerHTML += " 🤍";
+    }
+}
+
+</script>
+
+</body>
+</html>
